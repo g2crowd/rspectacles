@@ -12,7 +12,7 @@ module RSpectacles
     def defaults
       {
         batch_size: (ENV['RSPECTACLES_BATCH_SIZE'] || 1000).to_i,
-        last_run_primary_key: ENV['RSPECTACLES_RUN_KEY'] || ENV['CIRCLE_BUILD_NUM'] || SecureRandom.hex,
+        last_run_primary_key: ENV['RSPECTACLES_RUN_KEY'] || SecureRandom.hex,
         timeout: (ENV['RSPECTACLES_TIMEOUT'] || 15).to_i,
         rspectacles_url: ENV['RSPECTACLES_URL']
       }
